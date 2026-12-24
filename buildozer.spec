@@ -6,7 +6,7 @@ source.dir = .
 source.include_exts = py,png,jpg,jpeg,ttf,json
 version = 1.0.0
 
-requirements = python3,pygame-ce
+requirements = python3,pygame
 orientation = landscape
 fullscreen = 1
 android.api = 33
